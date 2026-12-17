@@ -96,7 +96,6 @@ Open or send a `GET` request to `/:code`, replacing `:code` with the generated s
 | --- | --- |
 | `npm run dev` | Start the development server with Nodemon |
 | `npm start` | Start the server |
-| `npm test` | Run the project's Node.js test suite |
 
 ## Notes
 
